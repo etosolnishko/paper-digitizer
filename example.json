@@ -1,0 +1,47 @@
+{
+  "mode": "observations",
+  "page": 1,
+  "scale": 3,
+  "panel": [
+    0,
+    0,
+    240,
+    240
+  ],
+  "kind": "numeric",
+  "ticks": [
+    20,
+    120,
+    220
+  ],
+  "tick_values": [
+    0,
+    10,
+    20
+  ],
+  "step": 1,
+  "colors": [
+    [
+      220,
+      20,
+      10
+    ]
+  ],
+  "radius": 6,
+  "y": [
+    20,
+    120,
+    220
+  ],
+  "values": [
+    1,
+    0.5,
+    0
+  ],
+  "exclude": [],
+  "tolerance": 0.005,
+  "series": [
+    "a"
+  ],
+  "shape": "circle"
+}
