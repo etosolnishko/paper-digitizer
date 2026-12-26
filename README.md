@@ -10,6 +10,14 @@ Extract data from scientific figures and numeric tables into CSV with **Codex** 
 
 The preview rounds the measured values. The [CSV](examples/coordinates.csv) keeps the original precision.
 
+## How it works
+
+Codex or Claude Code reads the figure or table and plans the extraction. In a local session, Python measures and checks the values on your computer, then saves them to CSV.
+
+**Privacy.** Your AI app may send file contents to its model provider. Asking for “local extraction only” skips public DOI lookups but does not disable cloud processing by the app.
+
+**Cost.** Paper Digitizer charges no separate fee. AI usage counts toward your [Codex](https://developers.openai.com/codex/pricing/) or [Claude Code](https://code.claude.com/docs/en/costs) plan or is billed at your API rates.
+
 ## Install
 
 1. Select **Code → Download ZIP**, extract the archive and open the folder containing `SKILL.md`.
@@ -55,7 +63,5 @@ Attach a PDF, PNG or JPG. Start with a single panel and include the axes, units,
 > Extract the data points from panel B into CSV, one column per series. Keep missing values blank and flag any points that need review.
 
 Check the output against the original before using it in research. Overlapping markers, error bars and cropped axes can affect measurements. Blank cells indicate unresolved values.
-
-**Privacy.** Python runs locally. Your AI app may process attachments. Optional source lookup sends a DOI to public services. Request “local extraction only” to skip that lookup.
 
 **Feedback.** Include your app, operating system, input format and expected versus actual values. Share only examples you have permission to disclose.
